@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+    <course id="1">
+        <name>Introduction to Computer Science</name>
+        <description>Basic concepts of programming and computer systems</description>
+        <capacity>30</capacity>
+        <enrolled>0</enrolled>
+    </course>
+    <course id="2">
+        <name>Data Structures and Algorithms</name>
+        <description>Advanced programming concepts</description>
+        <capacity>25</capacity>
+        <enrolled>0</enrolled>
+    </course>
+    <course id="3">
+        <name>Web Development</name>
+        <description>Building modern web applications</description>
+        <capacity>20</capacity>
+        <enrolled>0</enrolled>
+    </course>
+    <course id="4">
+        <name>Database Management</name>
+        <description>SQL and database design</description>
+        <capacity>25</capacity>
+        <enrolled>0</enrolled>
+    </course>
+</courses>

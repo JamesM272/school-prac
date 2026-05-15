@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" fill="#f5f7fa" />
+  <rect x="40" y="40" width="320" height="220" rx="20" fill="#ffffff" stroke="#d4e0f1" stroke-width="6" />
+  <circle cx="120" cy="120" r="22" fill="#4a90e2" />
+  <circle cx="200" cy="120" r="22" fill="#7ed321" />
+  <circle cx="280" cy="120" r="22" fill="#f5a623" />
+  <rect x="70" y="180" width="260" height="30" rx="8" fill="#4a90e2" opacity="0.15" />
+  <text x="200" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#2c3e50">Study Group</text>
+</svg>

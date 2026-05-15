@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Greenfield Institute</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="index.html" id="nav-school">School</a>
+        <a href="student_dashboard.html" id="nav-student" class="hidden">Student</a>
+        <a href="admin_dashboard.html" id="nav-admin" class="hidden">Admin</a>
+        <a href="../backend/php/logout.php" id="nav-logout" class="hidden">Logout</a>
+    </nav>
+    <div class="container">
+        <div class="dashboard-header">
+            <div class="header-content">
+                <h1>Student Dashboard</h1>
+                <p id="user-info">Welcome back! Ready to explore new courses?</p>
+            </div>
+            <div class="header-image">
+                <img src="images/students-studying.svg" alt="Student studying" class="dashboard-hero">
+            </div>
+        </div>
+
+        <div class="quick-stats">
+            <div class="stat-card">
+                <img src="images/course-icon.svg" alt="Courses" class="stat-icon">
+                <div class="stat-info">
+                    <h3 id="total-courses">0</h3>
+                    <p>Available Courses</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <img src="images/enrolled-icon.svg" alt="Enrolled" class="stat-icon">
+                <div class="stat-info">
+                    <h3 id="enrolled-count">0</h3>
+                    <p>My Enrollments</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <img src="images/progress-icon.svg" alt="Progress" class="stat-icon">
+                <div class="stat-info">
+                    <h3>85%</h3>
+                    <p>Completion Rate</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard">
+
+            <div class="dashboard-section">
+                <h3>Available Courses</h3>
+                <div class="search-container">
+                    <input type="text" id="course-search" placeholder="Search courses...">
+                    <select id="course-filter">
+                        <option value="">All Courses</option>
+                        <option value="available">Available Only</option>
+                    </select>
+                </div>
+                <div class="course-select-container">
+                    <select id="course-select">
+                        <option value="">Select a course</option>
+                    </select>
+                    <button id="register-selected-course" class="btn">Register Selected Course</button>
+                </div>
+                <div id="courses-list" class="courses-grid">
+                    <!-- Courses will be loaded here -->
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+                <h3>My Enrolled Courses</h3>
+                <div id="enrolled-courses" class="courses-grid">
+                    <!-- Enrolled courses will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

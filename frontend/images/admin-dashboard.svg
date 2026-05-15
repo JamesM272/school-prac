@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+  <rect width="500" height="300" rx="20" fill="#fdf8f0" stroke="#f3d5a0" stroke-width="8" />
+  <rect x="60" y="60" width="380" height="180" rx="16" fill="#ffffff" />
+  <path d="M100 110h80v20H100zM260 110h80v20h-80zM100 160h240v20H100z" fill="#f5a623" opacity="0.85" />
+  <circle cx="115" cy="210" r="18" fill="#4a90e2" />
+  <circle cx="185" cy="210" r="18" fill="#7ed321" />
+  <circle cx="255" cy="210" r="18" fill="#d0021b" />
+  <text x="250" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2c3e50">Admin Control</text>
+</svg>

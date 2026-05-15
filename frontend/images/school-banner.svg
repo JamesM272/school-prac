@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="grad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#5d9cec" />
+      <stop offset="100%" stop-color="#48c0f7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#grad)" />
+  <circle cx="200" cy="300" r="80" fill="#f5f7fa" opacity="0.85" />
+  <rect x="430" y="160" width="340" height="180" rx="20" fill="#ffffff" opacity="0.85" />
+  <rect x="520" y="130" width="140" height="40" rx="12" fill="#ffffff" opacity="0.9" />
+  <text x="600" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" fill="#2c3e50">School Campus</text>
+  <text x="600" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2c3e50">Welcome to Greenfield Institute</text>
+</svg>
