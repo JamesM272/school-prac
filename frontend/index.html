@@ -366,11 +366,61 @@
         <div class="logo-container">
             <img src="images/GREENFIELD 2026-05-10 at 3.07.10 PM.jpeg" alt="School Logo" class="site-logo">
         </div>
-        <div class="hero-section">
+        <div class="hero-section top-landing">
             <img src="images/GREENFIELD 2026-05-10 at 3.07.10 PM.jpeg" alt="Greenfield Institute Campus" class="hero-image">
             <div class="hero-overlay">
-                <h1>Greenfield Institute</h1>
-                <p>Empowering Education Through Technology</p>
+                <div class="hero-left">
+                    <h1>Greenfield Institute</h1>
+                    <p>Empowering Education Through Technology</p>
+                </div>
+                <div class="hero-auth">
+                    <div class="auth-container">
+                        <div class="auth-tabs">
+                            <button id="login-tab" class="tab active">Login</button>
+                            <button id="register-tab" class="tab">Register</button>
+                        </div>
+
+                        <div id="login-form" class="auth-form active">
+                            <h2>Login</h2>
+                            <form id="loginForm">
+                                <div class="form-group">
+                                    <label for="login-username">Username:</label>
+                                    <input type="text" id="login-username" name="username" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="login-password">Password:</label>
+                                    <input type="password" id="login-password" name="password" required>
+                                </div>
+                                <button type="submit" class="btn">Login</button>
+                            </form>
+                            <div id="login-message" class="message"></div>
+                        </div>
+
+                        <div id="register-form" class="auth-form">
+                            <h2>Student Registration</h2>
+                            <form id="registerForm">
+                                <div class="form-group">
+                                    <label for="reg-username">Username:</label>
+                                    <input type="text" id="reg-username" name="username" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-email">Email:</label>
+                                    <input type="email" id="reg-email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-password">Password:</label>
+                                    <input type="password" id="reg-password" name="password" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-confirm-password">Confirm Password:</label>
+                                    <input type="password" id="reg-confirm-password" name="confirm_password" required>
+                                </div>
+                                <button type="submit" class="btn">Register</button>
+                            </form>
+                            <div id="register-message" class="message"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -398,52 +448,7 @@
             </div>
         </div>
 
-        <div class="auth-container">
-            <div class="auth-tabs">
-                <button id="login-tab" class="tab active">Login</button>
-                <button id="register-tab" class="tab">Register</button>
-            </div>
-
-            <div id="login-form" class="auth-form active">
-                <h2>Login</h2>
-                <form id="loginForm">
-                    <div class="form-group">
-                        <label for="login-username">Username:</label>
-                        <input type="text" id="login-username" name="username" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="login-password">Password:</label>
-                        <input type="password" id="login-password" name="password" required>
-                    </div>
-                    <button type="submit" class="btn">Login</button>
-                </form>
-                <div id="login-message" class="message"></div>
-            </div>
-
-            <div id="register-form" class="auth-form">
-                <h2>Student Registration</h2>
-                <form id="registerForm">
-                    <div class="form-group">
-                        <label for="reg-username">Username:</label>
-                        <input type="text" id="reg-username" name="username" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="reg-email">Email:</label>
-                        <input type="email" id="reg-email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="reg-password">Password:</label>
-                        <input type="password" id="reg-password" name="password" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="reg-confirm-password">Confirm Password:</label>
-                        <input type="password" id="reg-confirm-password" name="confirm_password" required>
-                    </div>
-                    <button type="submit" class="btn">Register</button>
-                </form>
-                <div id="register-message" class="message"></div>
-            </div>
-        </div>
+        <!-- Auth forms moved into hero overlay (top-landing) -->
 
     </div>
 

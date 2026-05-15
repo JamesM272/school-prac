@@ -88,6 +88,45 @@ body {
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
 }
 
+/* Top-landing hero with auth panel */
+.top-landing .hero-image {
+    height: 480px;
+}
+
+.top-landing .hero-overlay {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 48px;
+    gap: 32px;
+    text-align: left;
+}
+
+.hero-left {
+    color: white;
+    max-width: 58%;
+}
+
+.hero-left h1 {
+    font-size: 3.2rem;
+    margin-bottom: 6px;
+}
+
+.hero-auth .auth-container {
+    max-width: 420px;
+    margin: 0;
+    background: rgba(255,255,255,0.98);
+    padding: 22px;
+}
+
+@media (max-width: 900px) {
+    .top-landing .hero-image { height: 420px; }
+    .top-landing .hero-overlay { flex-direction: column; padding: 24px; text-align:center; }
+    .hero-left { max-width: 100%; }
+    .hero-auth .auth-container { width: 100%; }
+}
+
 /* Welcome Section */
 .welcome-section {
     display: grid;
